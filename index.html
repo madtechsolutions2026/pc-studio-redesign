@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PC Studio V2 | Custom PCs, Gaming Hardware & Components</title>
+<meta name="description" content="Build a custom PC or shop graphics cards, processors, monitors and gaming peripherals at PC Studio by Ankit Infotech, Bengaluru.">
+<link rel="preload" href="assets/hero.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script><script defer src="app.js"></script></head>
+<body>
+<header>
+<div class="wrap top">
+<button class="menu" data-panel="Menu" aria-label="Menu"><i data-icon="grid"></i><span>Shop</span><i data-icon="down"></i></button>
+<a href="index.html" class="logo"><img src="assets/logo.png" alt="PC Studio home"></a>
+<form role="search"><input id="query" type="search" placeholder="Search products" aria-label="Search products" autocomplete="off"><button aria-label="Search" data-icon="search"></button><div id="suggest"></div></form>
+<div class="tools">
+<a class="account" href="https://www.pcstudio.in/my-account/" data-icon="user" aria-label="My account"></a>
+<button data-icon="heart" data-panel="Wishlist" aria-label="Wishlist"></button>
+<button data-icon="cart" data-panel="Cart" aria-label="Cart"></button>
+</div>
+<a class="cta builder" href="https://www.pcstudio.in/pc-build/"><i data-icon="pc"></i>PC Builder</a>
+</div>
+
+</header>
+<main>
+<div class="deck"><section id="hero" aria-label="Featured collections">
+<div class="wrap stage"><div id="copy"></div>
+<div class="pager"><div id="dots"></div><div class="arrows"><button aria-label="Previous banner" data-slide="-1" data-icon="left"></button><button aria-label="Next banner" data-slide="1" data-icon="right"></button></div></div></div>
+</section>
+<section id="categories" class="wrap" aria-label="Shop by category"></section></div><div id="shop" class="wrap"></div>
+<div id="about"><div class="wrap"><div><small>ABOUT PC STUDIO</small><h2>Built in Bengaluru.</h2><p>PC Studio is the online store of Ankit Infotech. Our Bengaluru team helps gamers, creators and professionals choose parts and assemble custom PCs for their work and play.</p><a href="https://www.pcstudio.in/about-us/">Our story <i data-icon="arrow"></i></a></div><img class="bench" alt="Illustration of a graphics card being installed" loading="lazy" src="assets/bench.webp"></div></div>
+<div class="wrap" id="lower"></div>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+<dialog aria-labelledby="panelTitle"><div class="paneltop"><h3 id="panelTitle"></h3><button data-icon="close" aria-label="Close" id="close"></button></div><div id="inside"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
