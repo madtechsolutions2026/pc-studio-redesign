@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PC Studio | Design previews</title>
+<style>
+@font-face{font-family:Manrope;src:url(v3/assets/body.woff2)}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f8;color:#202023;font:16px Manrope,Arial,sans-serif}
+main{width:min(91%,1500px);margin:auto;padding:clamp(32px,8vh,90px) 0}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ddd;padding-bottom:23px}
+header img{width:clamp(138px,14vw,195px);margin-left:-1%}
+small{font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:#695342}
+h1{font-size:clamp(34px,4.5vw,75px);letter-spacing:-.06em;line-height:1.1;margin:1.15em 0 .7em}
+h1 span{color:#f47625}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,2vw,32px)}
+a{display:block;border-radius:22px;background:white;color:inherit;text-decoration:none;overflow:hidden;box-shadow:0 8px 35px #25253a0d;border:1px solid #e4e4e7;transition:.2s}
+a:hover,a:focus-visible{border-color:#f47625;transform:translateY(-4px)}
+nav img{display:block;width:100%;aspect-ratio:1440/940;border-bottom:1px solid #eee}
+div{padding:6%;display:grid;gap:5px;grid-template-columns:1fr auto;align-items:center}
+strong{font-size:clamp(19px,1.7vw,28px);letter-spacing:-.04em}
+b{font-size:23px;grid-row:1/3;grid-column:2;background:#ffeadc;border-radius:50%;width:44px;height:44px;display:grid;place-items:center}
+a:hover b{background:#f47625}
+@media(max-width:850px){nav{grid-template-columns:1fr}main{max-width:550px}header small{font-size:9px}}
+</style>
+</head>
+<body><main>
+<header><img src="v3/assets/logo.png" alt="PC Studio"><small>Design previews</small></header>
+<h1>Choose a version<span>.</span></h1>
+<nav aria-label="Storefront versions">
+<a href="v1/"><img src="v1/preview-1440.png" alt=""><div><small>Version 1</small><strong>Minimal 3D</strong><b aria-hidden="true">↗</b></div></a>
+<a href="v2/"><img src="v2/preview-1440.png" alt=""><div><small>Version 2</small><strong>Neumorphism</strong><b aria-hidden="true">↗</b></div></a>
+<a href="v3/"><img src="v3/preview-1440.png" alt=""><div><small>Version 3</small><strong>Glassmorphism</strong><b aria-hidden="true">↗</b></div></a>
+</nav>
+</main></body></html>
